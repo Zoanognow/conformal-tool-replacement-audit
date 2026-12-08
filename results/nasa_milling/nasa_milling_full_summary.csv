@@ -1,0 +1,2 @@
+﻿cases,rmse_median,rmse_le_0.10,defined_t_r_and_t_tail,early_trigger,late_trigger,all_tail_picp_mean,pre_tail_defined,gate_rmse,gate_defined,gate_pass
+14,0.09451231427715348,9,14,13,1,0.9142857142857144,1,True,True,True

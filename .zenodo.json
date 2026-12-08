@@ -1,0 +1,22 @@
+{
+  "title": "Conformal Tool Replacement Audit — PHM 2010 (code and derived results)",
+  "description": "Code, frozen configuration and derived result tables for a leave-one-cutter-out audit of one-sided conformal bounds for tool replacement on the PHM 2010 milling benchmark. The release includes the stage-conditional coverage audit, guarded stage-wise alpha allocation, renewal-reward cost evaluation, the NASA Milling external consistency check, and the manuscript figures. Raw PHM 2010 and NASA Milling signals are not redistributed; download instructions are in data/README.md. Code is MIT-licensed; derived tables and figures are CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Zhang, Zijian",
+      "affiliation": "Dongfang Electric Group Dongfang Turbine Co., Ltd.; University of Electronic Science and Technology of China"
+    }
+  ],
+  "upload_type": "software",
+  "publication_date": "2026-12-08",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": [
+    "conformal prediction",
+    "conditional coverage",
+    "tool replacement",
+    "PHM 2010",
+    "prognostics and health management",
+    "uncertainty quantification"
+  ]
+}

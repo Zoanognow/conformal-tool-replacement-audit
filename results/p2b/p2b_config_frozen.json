@@ -1,0 +1,39 @@
+{
+  "version": "p2b-v1",
+  "model": "ridge_isotonic",
+  "constraint": "isotonic",
+  "alpha_primary": 0.1,
+  "alpha_secondary": 0.05,
+  "edges_primary": [
+    80.0,
+    140.0
+  ],
+  "edges_sensitivity": [
+    80.0,
+    150.0
+  ],
+  "min_group": 10,
+  "candidates": [
+    "seg_norm_sym",
+    "seg_norm_asym"
+  ],
+  "gate": {
+    "g1_c4_high_picp_min": 0.85,
+    "g2_c4_high_mpiw_max": 47.43899992137264,
+    "g3_ridge_net_value_min": 0.026646624833333,
+    "g3_overall_best_net_value": 0.0863453
+  },
+  "replay": {
+    "rho": 10.0,
+    "h": 3,
+    "k": 10,
+    "sigma_r_mode": "ols_se",
+    "p_star_gate": 0.25
+  },
+  "input_sha256": {
+    "features.parquet": "2309749c096af7bc5dd37e36a49e73be660f05d611ef9482c643cc0d3a10bfa6",
+    "loto_results.csv": "6d24f3e20f5291f54c988b207e4f108c3ddb362bf7a79b777a0e16006aa78b97",
+    "conformal_predictions.csv": "e9a4cd7af3d26a91a39c80c4002916b09010924d9d6a0ee13b78ed38b6f7a5c6"
+  },
+  "config_hash": "5fb2e91b1f916bb0a3887af61ebc4dd2c77ee8b782215b861e8a9e21ceb84eb6"
+}

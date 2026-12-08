@@ -1,0 +1,10 @@
+﻿outer,limit,method,feasible,fallback_relative,lam,alpha_early,alpha_near,alpha_tail,mean_cov,mean_tail,mean_stage_min,met_guard,fallback_bins
+c1,121,relative_cp,False,True,,,,,,,,False,
+c1,138,relative_cp,False,True,,,,,,,,False,
+c1,155,stage,True,False,0.0,0.01,0.3,0.05,0.8968253968253967,1.0,0.803030303030303,True,0.0
+c4,121,relative_cp,False,True,,,,,,,,False,
+c4,138,relative_cp,False,True,,,,,,,,False,
+c4,155,relative_cp,False,True,,,,,,,,False,
+c6,121,stage,True,False,0.0,0.01,0.05,0.02,0.9777777777777779,1.0,0.9448818897637795,True,0.0
+c6,138,stage,True,False,0.0,0.01,0.3,0.02,0.9777777777777779,1.0,0.9588235294117646,True,0.0
+c6,155,stage,True,False,0.0,0.01,0.3,0.02,0.9777777777777779,1.0,0.9650000000000001,True,0.0

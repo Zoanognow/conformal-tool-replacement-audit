@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived tables, please cite the manuscript and the archived release."
+title: "Conformal Tool Replacement Audit — PHM 2010"
+abstract: "Code, frozen configuration and derived result tables for a leave-one-cutter-out audit of one-sided conformal bounds for tool replacement on PHM 2010."
+authors:
+  - family-names: Zhang
+    given-names: Zijian
+    affiliation: "Dongfang Electric Group Dongfang Turbine Co., Ltd.; University of Electronic Science and Technology of China"
+    email: 1845043193@qq.com
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
