@@ -80,4 +80,4 @@ These scripts write to `results/stage_conformal/`. The `step7_*` scripts use the
 
 ## Citation
 
-If you use this release, cite the manuscript above and the archived release DOI (to be assigned on Zenodo).
+If you use this release, cite the manuscript above and the archived release DOI (to be assigned on Zenodo). Code repository: https://github.com/Zoanognow/conformal-tool-replacement-audit
